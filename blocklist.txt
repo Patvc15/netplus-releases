@@ -1,0 +1,8 @@
+# Liste publique de Net+ (domaines publicitaires bloqués avec leurs sous-domaines, une entrée par ligne).
+# Lue une fois par jour par Net+ 1.0.0-rc10 et plus. Ne mettre ici que des domaines de régies ou de traceurs.
+presage.io
+ogury.io
+safedk.com
+appsflyersdk.com
+mediation.unity3d.com
+iads.unity3d.com
