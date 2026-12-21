@@ -6,3 +6,8 @@ safedk.com
 appsflyersdk.com
 mediation.unity3d.com
 iads.unity3d.com
+# 2.2.0 (point 10) : régies des applis VidMate et Block Blast absentes des listes intégrées. Compléter avec le relevé
+# « Serveurs contactés » d'un testeur (rapport testeur, section « Serveurs relevés »).
+pangolin-sdk-toutiao.com
+bigossp.com
+moloco.com
